@@ -1,0 +1,6 @@
+python-dotenv
+pandas==0.25.3
+psycopg2-binary==2.9.6
+
+# python3 -m venv venv
+# source venv/bin/activate
